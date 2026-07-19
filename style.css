@@ -1,0 +1,268 @@
+#homepage {
+
+    background-color: #1C1C1C;
+
+}
+
+#whydarkweb {
+
+    background-color: #1C1C1C;
+
+}
+
+#wofürdarkweb {
+
+    background-color: #1C1C1C;
+
+}
+
+#werVerwendet {
+
+    background-color: #1C1C1C;
+
+}
+
+#wieAufgebaut {
+
+    background-color: #1C1C1C;
+
+}
+
+#wofürDarkwebHeader {
+
+    text-align: center;
+    font-family: 'Courier New';
+    font-size: xx-large;
+    color: #D3D3D3;
+
+}
+
+#werVerwendetHeader {
+
+    text-align: center;
+    font-family: 'Courier New';
+    font-size: xx-large;
+    color: #D3D3D3;
+
+}
+
+#Überschrift {
+
+    text-align: center;
+    font-family: 'Courier New';
+    font-size: xx-large;
+    color: #D3D3D3;
+
+}
+
+#Überschrift2 {
+
+    text-align: center;
+    font-family: 'Courier New';
+    font-size: xx-large;
+    color: #D3D3D3;
+
+}
+
+#wieAufgebautheader {
+
+    text-align: center;
+    font-family: 'Courier New';
+    font-size: xx-large;
+    color: #D3D3D3;
+
+}
+
+#hpgtext {
+
+    color: #D3D3D3;
+    background-color: #1B3B4B;
+    width: 1000px;
+    height: 100px;
+    margin-left: 100px;
+    margin-top: 150px;
+
+    border: 6px solid #4f6d7a;
+
+}
+#txthpg {
+
+    margin-left: 30px;
+    font-size: x-large;
+    text-align: center;
+
+}
+
+.contact-info {
+
+    background-color: #1B3B4B;
+    color: #D3D3D3;
+    margin-top: 200px;
+    font-size: small;
+    border: 6px solid #4f6d7a;
+}
+
+.button {
+    display: inline-block;
+    padding: 20px 30px;
+    background-color: #1B3B4B;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    margin-top: 100px;
+    margin-left: 40px;
+
+}
+
+.button:hover {
+    transform: scale(1.07);
+    background-color: #275a6e;
+    box-shadow: 0 0 15px #275a6e;
+}
+
+.werJournalist {
+
+    background-color: #1B3B4B;
+    padding: 25px;
+    color: white;
+    margin-top: 80px;
+    border: 6px solid #4f6d7a;
+}
+
+.werJournalistHeader {
+
+    text-decoration: none;
+    font-size: 18px;
+
+}
+
+.WerActivist {
+
+    background-color: #1B3B4B;
+    padding: 25px;
+    color: white;
+    margin-top: 10px;
+    border: 6px solid #4f6d7a;
+}
+
+.werActivistHeader {
+
+    text-decoration: none;
+    font-size: 18px;
+
+}
+
+.werHumans {
+
+    background-color: #1B3B4B;
+    padding: 25px;
+    color: white;
+    margin-top: 10px;
+    border: 6px solid #4f6d7a;
+}
+
+.werHumansHeader {
+
+    text-decoration: none;
+    font-size: 18px;
+
+}
+
+.werUser {
+
+    background-color: #1B3B4B;
+    padding: 25px;
+    color: white;
+    margin-top: 10px;
+    border: 6px solid #4f6d7a;
+}
+
+.werUserHeader {
+
+    text-decoration: none;
+    font-size: 18px;
+
+}
+
+.werScientists {
+
+    background-color: #1B3B4B;
+    padding: 25px;
+    color: white;
+    margin-top: 10px;
+    border: 6px solid #4f6d7a;
+}
+
+.werScientistsHeader {
+
+    text-decoration: none;
+    font-size: 18px;
+
+}
+
+.werCriminals {
+
+    background-color: #1B3B4B;
+    padding: 25px;
+    color: white;
+    margin-top: 10px;
+    border: 6px solid #4f6d7a;
+}
+
+.werCriminalsHeader {
+
+    text-decoration: none;
+    font-size: 18px;
+
+}
+
+.werPolice {
+
+    background-color: #1B3B4B;
+    padding: 25px;
+    color: white;
+    margin-top: 10px;
+    border: 6px solid #4f6d7a;
+}
+
+.werPoliceHeader {
+
+    text-decoration: none;
+    font-size: 18px;
+
+}
+
+.Überschriften2Ordnung {
+
+    font-size: medium;
+
+}
+
+#textUnter {
+
+    color: white;
+
+}
+
+#aufgebautIMG {
+
+    width: 450px;
+    height: 170px;
+    margin-left: 400px;
+}
+
+ul {
+    margin-right: 50px;
+    display: flex;
+    list-style: none;
+
+}
+
+#hpgfoto {
+
+    height: 400px;
+    width: 700px;
+    margin-left: 250px;
+    margin-top: 100px;
+
+}
